@@ -7,11 +7,12 @@ Home Assistant integration with the prayer times of **Masjid Al Hikmah / PPME De
 It provides the same kind of sensors as the Mawaqit integration, with a `hikma_` prefix so
 both can be installed side by side.
 
-## Installation (HACS / Marketplace)
+## Installation (Marketplace / HACS)
 
-1. In Home Assistant open **HACS** (Marketplace) → ⋮ → **Custom repositories**.
-2. Add `https://github.com/mchoui/hikma-adhan` with category **Integration**.
-3. Install **Hikma Adhan** and restart Home Assistant.
+1. In Home Assistant open **Settings → Marketplace** (HACS on older versions).
+2. Choose **Add from link** (HACS: ⋮ → *Custom repositories*) and enter
+   `https://github.com/mchoui/hikma-adhan`, category **Integration**.
+3. Install **Hikma Adhan**.
 4. **Settings → Devices & services → Add integration → Hikma Adhan.**
 
 ## Sensors
