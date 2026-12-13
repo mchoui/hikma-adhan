@@ -1,0 +1,14 @@
+{
+  "domain": "hikma_adhan",
+  "name": "Hikma Adhan",
+  "codeowners": ["@mchoui"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/mchoui/hikma-adhan",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/mchoui/hikma-adhan/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.0"
+}

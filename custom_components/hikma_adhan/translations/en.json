@@ -1,0 +1,34 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hikma Adhan",
+        "description": "Prayer times of Masjid Al Hikmah / PPME Den Haag, read from ppmedenhaag.nl. No settings are needed."
+      }
+    },
+    "abort": {
+      "already_configured": "Hikma Adhan is already set up.",
+      "single_instance_allowed": "Hikma Adhan is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Hikma Adhan options",
+        "description": "The website does not publish iqama or jumu'a times. Set the iqama offsets (minutes after the adhan), a fixed jumu'a time (HH:MM, leave empty to use dhuhr) and how many minutes before a prayer the preparation sensor fires.",
+        "data": {
+          "iqama_fajr": "Fajr iqama (minutes after adhan)",
+          "iqama_dhuhr": "Dhuhr iqama (minutes after adhan)",
+          "iqama_asr": "Asr iqama (minutes after adhan)",
+          "iqama_maghrib": "Maghrib iqama (minutes after adhan)",
+          "iqama_isha": "Isha iqama (minutes after adhan)",
+          "jumua_time": "Jumu'a time (HH:MM, empty = dhuhr)",
+          "preparation_minutes": "Preparation (minutes before the next prayer)"
+        }
+      }
+    },
+    "error": {
+      "invalid_time": "Use the format HH:MM, for example 13:30."
+    }
+  }
+}
